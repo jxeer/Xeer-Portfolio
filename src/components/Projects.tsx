@@ -12,6 +12,7 @@ import harmoniaScreenshot from "@assets/harmonia.png";
 import mattereumScreenshot from "@assets/mattereum.png";
 import coral8Screenshot from "@assets/coral8.png";
 import capitalopsScreenshot from "@assets/capitalops.png";
+import iaSystemsScreenshot from "@assets/ia-systems.png";
 
 export default function Projects() {
   const ref = useRef(null);
@@ -219,7 +220,15 @@ export default function Projects() {
                         data-testid={`img-project-${currentProject.id}`}
                       />
                     )}
-                    {currentProject.id !== "arcade-atlas" && currentProject.id !== "weather-track" && currentProject.id !== "chat" && currentProject.id !== "capitalops" && (
+                    {currentProject.id === "ia-systems" && (
+                      <img
+                        src={iaSystemsScreenshot}
+                        alt={currentProject.title}
+                        className="w-full h-full object-cover"
+                        data-testid={`img-project-${currentProject.id}`}
+                      />
+                    )}
+                    {currentProject.id !== "arcade-atlas" && currentProject.id !== "weather-track" && currentProject.id !== "chat" && currentProject.id !== "capitalops" && currentProject.id !== "ia-systems" && (
                       <div className="bg-gradient-to-br from-purple-600 to-pink-600 p-8 flex items-center justify-center min-h-[400px]">
                         <div className="text-white/20 text-center">
                           <div className="text-6xl font-bold mb-4">

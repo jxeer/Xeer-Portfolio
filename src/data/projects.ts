@@ -44,4 +44,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/jxeer/capitalOps-API",
     images: [],
   },
+  {
+    id: "ia-systems",
+    title: "IA Systems",
+    description:
+      "IA Systems is a promotional website built for an aerospace and intelligence company serving government and infrastructure clients. Designed with a sleek, tactical dark-mode look, it uses smooth scroll animations and interactive visuals to showcase the company's capabilities across defense, disaster response, and critical infrastructure.",
+    tags: ["React", "Tailwind CSS", "Vite"],
+    githubUrl: "https://github.com/jxeer/ia-systems",
+    images: [],
+  },
 ];
