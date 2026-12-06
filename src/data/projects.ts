@@ -35,4 +35,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/jxeer/Coral8",
     images: ["project-desktop-3", "project-desktop-4"],
   },
+  {
+    id: "capitalops",
+    title: "CapitalOps",
+    description:
+      "CapitalOps is an all-in-one project management platform for commercial real estate projects. It brings developers, investors, contractors, and managers into one shared workspace to handle fundraising, track project progress, and streamline communication—replacing messy spreadsheets and endless email chains with real-time dashboards and secure file sharing.",
+    tags: ["React", "TypeScript", "Vite", "Flask", "PostgreSQL"],
+    githubUrl: "https://github.com/jxeer/capitalOps-API",
+    images: [],
+  },
 ];
