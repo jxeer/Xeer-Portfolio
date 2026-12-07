@@ -62,4 +62,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/jxeer/briefline",
     images: ["@assets/briefline.png"],
   },
+  {
+    id: "somnara",
+    title: "Somnara",
+    description:
+      "Somnara is a dark, glassmorphic sleep quality journal and pattern-analysis web app. Users can log nightly sleep timing, subjective quality, morning readiness, onset latency, awakenings, notes, and eight pre-sleep habits. From those logs, Somnara computes weekly summaries that isolate how specific habits affect sleep quality.",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Data Visualization"],
+    githubUrl: "https://github.com/jxeer/somnara.git",
+    images: ["@assets/somnara.png"],
+  },
 ];
