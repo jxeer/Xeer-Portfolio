@@ -53,4 +53,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/jxeer/ia-systems",
     images: [],
   },
+  {
+    id: "briefline",
+    title: "Briefline",
+    description:
+      "Briefline is a productivity app that turns messy meeting notes into clear, assigned action items—without needing an awkward AI bot to join your calls. Users can quickly review tasks, assign them to teammates from a saved directory, and send personalized summaries straight to Slack or email.",
+    tags: ["React", "TypeScript", "Node.JS", "Slack API"],
+    githubUrl: "https://github.com/jxeer/briefline",
+    images: ["@assets/briefline.png"],
+  },
 ];
