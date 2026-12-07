@@ -15,6 +15,7 @@ import capitalopsScreenshot from "@assets/capitalops.png";
 import iaSystemsScreenshot from "@assets/ia-systems.png";
 import brieflineScreenshot from "@assets/briefline.png";
 import somnaraScreenshot from "@assets/somnara.png";
+import adelanaScreenshot from "@assets/adelana.png";
 
 export default function Projects() {
   const ref = useRef(null);
@@ -246,7 +247,15 @@ export default function Projects() {
                         data-testid={`img-project-${currentProject.id}`}
                       />
                     )}
-                    {currentProject.id !== "arcade-atlas" && currentProject.id !== "weather-track" && currentProject.id !== "chat" && currentProject.id !== "capitalops" && currentProject.id !== "ia-systems" && currentProject.id !== "briefline" && currentProject.id !== "somnara" && (
+                    {currentProject.id === "adelana" && (
+                      <img
+                        src={adelanaScreenshot}
+                        alt={currentProject.title}
+                        className="w-full h-full object-cover"
+                        data-testid={`img-project-${currentProject.id}`}
+                      />
+                    )}
+                    {currentProject.id !== "arcade-atlas" && currentProject.id !== "weather-track" && currentProject.id !== "chat" && currentProject.id !== "capitalops" && currentProject.id !== "ia-systems" && currentProject.id !== "briefline" && currentProject.id !== "somnara" && currentProject.id !== "adelana" && (
                       <div className="bg-gradient-to-br from-purple-600 to-pink-600 p-8 flex items-center justify-center min-h-[400px]">
                         <div className="text-white/20 text-center">
                           <div className="text-6xl font-bold mb-4">
