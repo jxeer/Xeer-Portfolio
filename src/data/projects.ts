@@ -73,7 +73,7 @@ export const projects: Project[] = [
   },
   {
     id: "adelana",
-    title: "Adelana",
+    title: "Adelana Gallery",
     description:
       "Adelana is an immersive online gallery for a mixed-media artist, designed to feel less like a storefront and more like stepping into the studio. Visitors browse a curated collection of pieces while ambient background music sets a calm, reflective tone. A built-in virtual concierge chatbot invites guests into conversation with each work—discussing symbolism, technique, materials, and the artist's process and intentions—turning the gallery into a quiet, personal dialogue between viewer, art, and maker.",
     tags: ["React", "TypeScript", "AI Chatbot", "Audio"],
